@@ -1,0 +1,33 @@
+# Build
+build/
+Binaries/
+*.exe
+*.pck
+*.apk
+
+# Godot
+.godot/
+*.tmp
+
+# Unity
+Library/
+Temp/
+obj/
+Logs/
+UserSettings/
+
+# DCC
+*.blend1
+*.max
+*.psb
+*.xcf
+*.sbsar
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+*.key
+*.pem
